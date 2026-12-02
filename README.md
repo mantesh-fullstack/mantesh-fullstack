@@ -90,9 +90,9 @@ I am currently developing my skills in Python Full Stack Development through han
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mantesh-fullstack&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mantesh-fullstack&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=mantesh-fullstack&theme=tokyonight&hide_border=true)
 
